@@ -1,0 +1,695 @@
+/* =========================================
+   1. VARIABLES Y GLOBALES
+   ========================================= */
+:root {
+    --movistar-blue: #003755;
+    --movistar-cyan: #00A9E0;
+    --movistar-teal: #2DC2BB;
+    --bg-light-blue: #eef9fe;
+    --text-dark: #313131;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-dark);
+    overflow-x: hidden;
+}
+
+.section-padding { padding: 80px 0; }
+.section-title { font-weight: 800; color: var(--movistar-blue); margin-top: 10px; }
+.bg-light-gray { background-color: #f4f6f8; }
+.text-movistar { color: var(--movistar-blue); }
+.text-teal { color: var(--movistar-teal); }
+
+/* =========================================
+   2. NAVBAR (EFECTO VIDRIO Y SCROLL)
+   ========================================= */
+.custom-nav {
+    background-color: #eefbfb;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    transition: all 0.4s ease;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.custom-nav.scrolled {
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: blur(10px);
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+    box-shadow: 0 4px 20px rgba(0, 55, 85, 0.1) !important;
+}
+
+.nav-link { font-weight: 500; color: #555 !important; }
+.nav-link:hover { color: var(--movistar-cyan) !important; }
+
+/* =========================================
+   3. HERO / ETAPAS DE FORMACIÓN
+   ========================================= */
+.hero-section {
+    background: linear-gradient(135deg, #005c84 0%, #00a9e0 100%);
+    min-height: 500px;
+    padding-top: 60px;
+    display: flex;
+    align-items: center;
+}
+/* --- NUEVO ESTILO PREMIUM PARA CARDS --- */
+
+/* Estilo Base para todas las tarjetas */
+.stage-card, .simple-card {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px); /* Efecto vidrio */
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 20px; /* Bordes más redondeados y amigables */
+    box-shadow: 0 10px 30px rgba(0, 55, 85, 0.08); /* Sombra con toque azul */
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Línea de acento degradada en la parte superior */
+.stage-card::before, .simple-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(to right, var(--movistar-cyan), var(--movistar-teal));
+    opacity: 0.7;
+}
+
+/* Efecto al pasar el mouse */
+.stage-card:hover, .simple-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0, 169, 224, 0.15);
+    background: #ffffff;
+}
+
+/* Modernización de los Iconos */
+.icon-box, .simple-card i {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, rgba(0, 169, 224, 0.1), rgba(45, 194, 187, 0.1));
+    color: var(--movistar-cyan);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.stage-card:hover .icon-box, .simple-card:hover i {
+    background: var(--movistar-cyan);
+    color: white;
+    transform: rotate(-5deg);
+}
+
+/* Los numeritos de las etapas (Badges) */
+.card-badge {
+    position: absolute;
+    top: 20px;
+    right: 20px; /* Movido a la derecha para un look más moderno */
+    left: auto;
+    width: 28px;
+    height: 28px;
+    background: var(--movistar-blue);
+    color: white;
+    font-size: 0.75rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Títulos más potentes */
+.card-title, .simple-card h6 {
+    color: var(--movistar-blue);
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+/* =========================================
+   5. MÉTRICAS
+   ========================================= */
+.metric-card {
+    background: white; padding: 30px 15px; border-radius: 12px;
+    transition: 0.3s; border: 1px solid #eee; text-align: center;
+}
+.metric-card:hover { box-shadow: 0 5px 20px rgba(0,0,0,0.08); }
+.metric-icon { font-size: 2.5rem; color: var(--movistar-teal); margin-bottom: 15px; }
+
+/* =========================================
+   6. EQUIPO, MIX Y TRAINERS
+   ========================================= */
+.dashed-box { border: 2px dashed var(--movistar-cyan); border-radius: 20px; padding: 20px; background-color: white; }
+
+.team-card { 
+    background: white; padding: 10px; border-radius: 8px; 
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); transition: 0.2s; 
+}
+.team-card img { border: 1px solid #ddd; object-fit: cover; }
+
+.role-badge { 
+    background-color: var(--movistar-blue); color: white; 
+    font-size: 0.65rem; padding: 5px; border-radius: 4px; 
+    min-height: 40px; display: flex; align-items: center; justify-content: center; 
+}
+
+.connector-line { width: 2px; height: 30px; background-color: #ccc; margin: 0 auto; }
+
+/* ESTILOS ESPECÍFICOS TRAINERS */
+.trainer-card {
+    position: relative;
+    padding: 10px;
+    transition: transform 0.2s;
+}
+.trainer-card:hover { transform: scale(1.05); }
+
+.trainer-card img { border: 2px solid white; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+
+.trainer-card .flag {
+    font-size: 1.2rem;
+    position: absolute;
+    bottom: 55px; /* Ajuste para que flote sobre la foto */
+    right: 20%;
+    background: white;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    line-height: 1;
+}
+
+.cyan-banner {
+    background-color: var(--movistar-cyan);
+    color: white;
+    font-weight: bold;
+    text-align: right;
+    padding: 10px 25px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    font-style: italic;
+    box-shadow: 0 4px 10px rgba(0, 169, 224, 0.2);
+}
+
+/* =========================================
+   7. GESTIÓN E2E (CICLO DE VIDA)
+   ========================================= */
+.top-process-card {
+    padding: 20px 10px; border-radius: 12px; color: white; text-align: center; box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center;
+}
+.bg-purple { background: linear-gradient(135deg, #9b2c96, #7a2276); }
+.bg-yellow { background: linear-gradient(135deg, #fce83a, #e6d32e); color: #333 !important; }
+.bg-orange { background: linear-gradient(135deg, #f4a900, #d69400); }
+.bg-cyan { background: linear-gradient(135deg, #00a9e0, #008bb8); }
+
+.lifecycle-box {
+    background: white; border-radius: 12px; box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+    display: flex; flex-direction: column; border: 1px solid #eee; border-top: 5px solid var(--movistar-blue);
+}
+.box-header { background-color: var(--movistar-blue); color: white; padding: 12px; text-align: center; font-weight: 700; font-size: 0.85rem; border-radius: 11px 11px 0 0; }
+.box-body { padding: 25px 15px; flex-grow: 1; display: flex; align-items: center; justify-content: center; }
+.step-item { display: flex; flex-direction: column; align-items: center; width: 70px; }
+.step-item span { font-size: 0.65rem; font-weight: 600; margin-top: 8px; color: #666; }
+.step-icon { width: 42px; height: 42px; border-radius: 50%; background: white; border: 2px solid #eee; display: flex; align-items: center; justify-content: center; }
+.step-line { flex: 1; max-width: 25px; height: 2px; background-color: #eee; margin-bottom: 24px; }
+.dashed-style { border: 2px dashed var(--movistar-cyan) !important; border-top-style: solid !important; background-color: #f9feff; }
+
+/* =========================================
+   8. FLUJO GLOBAL Y PIRÁMIDE
+   ========================================= */
+.global-card { border-radius: 1rem; transition: 0.3s; border: none; width: 100%; }
+.global-card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.15); }
+.bg-teal { background-color: var(--movistar-teal); }
+.bg-dark-blue { background-color: #2B2A29; }
+.bg-light-brown { background-color: #D6A461; }
+
+.pyramid-level { background: white; border: 2px solid; padding: 12px; margin: 5px auto; border-radius: 8px; font-weight: bold; position: relative; z-index: 2; }
+.level-1 { border-color: #dc3545; width: 40%; color: #dc3545; }
+.level-2 { border-color: #0d6efd; width: 60%; color: #0d6efd; }
+.level-3 { border-color: #198754; width: 80%; color: #198754; }
+.level-4 { border-color: #fd7e14; width: 100%; color: #fd7e14; }
+
+/* =========================================
+   9. UX EFECTOS (SCROLL / BOTONES)
+   ========================================= */
+#scroll-progress { position: fixed; top: 0; left: 0; width: 0%; height: 4px; background: linear-gradient(to right, var(--movistar-cyan), var(--movistar-teal)); z-index: 9999; }
+#back-to-top { position: fixed; bottom: 25px; right: 25px; width: 45px; height: 45px; background-color: var(--movistar-blue); color: white; border-radius: 50%; border: none; opacity: 0; visibility: hidden; transition: 0.4s; z-index: 1000; }
+#back-to-top.show { opacity: 1; visibility: visible; }
+
+.fade-in-section { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+.fade-in-section.is-visible { opacity: 1; transform: translateY(0); }
+
+/* =========================================
+   10. MEDIA QUERIES (RESPONSIVO)
+   ========================================= */
+@media (max-width: 991px) {
+    .offset-mobile-right { margin-left: 12% !important; margin-right: auto !important; }
+    .lifecycle-box { margin-bottom: 15px; }
+}
+@media (max-width: 768px) {
+    .lifecycle-container { flex-direction: column; }
+    .lifecycle-arrow { transform: rotate(90deg); margin: 10px 0; }
+    .flow-step { min-width: 130px; margin-bottom: 5px; }
+    .trainer-card .flag { right: 30%; } /* Ajuste flag en móvil */
+}
+
+.pulse-anim { animation: pulse-red 2s infinite; }
+@keyframes pulse-red {
+    0% { box-shadow: 0 0 0 0 rgba(220, 53, 69, 0.4); }
+    70% { box-shadow: 0 0 0 8px rgba(220, 53, 69, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(220, 53, 69, 0); }
+}
+
+.channel-pill { background-color: #f8f9fa; padding: 10px 20px; border-radius: 50px; font-size: 0.85rem; color: #666; font-weight: 600; transition: 0.3s; border: 1px solid #eee; display: flex; align-items: center; gap: 8px; }
+.channel-pill:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(0, 169, 224, 0.15); background-color: white; }
+.bg-movistar-dark { background: linear-gradient(to right, #003755, #0082b4); }
+
+/* =========================================
+   NUEVO ESTILO PREMIUM: FLUJO E2E
+   ========================================= */
+.premium-flow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+}
+
+.flow-node {
+    background: white;
+    padding: 12px 20px;
+    border-radius: 50px;
+    border: 1px solid #e0e6ed;
+    color: var(--movistar-blue);
+    font-weight: 600;
+    font-size: 0.85rem;
+    box-shadow: 0 4px 15px rgba(0, 55, 85, 0.05);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+}
+
+.flow-node:hover {
+    transform: translateY(-3px);
+    border-color: var(--movistar-cyan);
+    color: var(--movistar-cyan);
+    box-shadow: 0 8px 20px rgba(0, 169, 224, 0.1);
+}
+
+.node-formacion { border-left: 4px solid var(--movistar-cyan); }
+.node-calidad { border-left: 4px solid var(--movistar-teal); }
+
+/* =========================================
+   NUEVO ESTILO PREMIUM: MÉTRICAS (DASHBOARD)
+   ========================================= */
+.metric-card-premium {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 35px 20px;
+    text-align: center;
+    border: 1px solid rgba(0, 169, 224, 0.1);
+    box-shadow: 0 10px 25px rgba(0, 55, 85, 0.04);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.metric-card-premium:hover {
+    transform: scale(1.05);
+    box-shadow: 0 20px 40px rgba(0, 55, 85, 0.1);
+    border-color: var(--movistar-cyan);
+}
+
+.metric-icon-circle {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
+    background: #f0f7ff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    color: var(--movistar-cyan);
+    transition: 0.4s;
+}
+
+.metric-card-premium:hover .metric-icon-circle {
+    background: var(--movistar-cyan);
+    color: white;
+    transform: rotateY(360deg);
+}
+
+/* --- EQUIPO PREMIUM COMPLETO --- */
+
+.premium-tools-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 25px;
+    border: 1px solid rgba(0, 169, 224, 0.2);
+    box-shadow: 0 15px 35px rgba(0, 55, 85, 0.05);
+}
+
+.tool-item-premium {
+    padding: 6px 10px;
+    margin-bottom: 6px;
+    border-radius: 8px;
+    transition: 0.3s;
+    background: rgba(255, 255, 255, 0.5);
+    border: 1px solid transparent;
+}
+.tool-item-premium:hover {
+    background: white;
+    transform: translateX(8px);
+    border-color: var(--movistar-cyan);
+}
+
+/* Nodos de equipo */
+.team-node-premium, .trainer-node-premium {
+    background: white;
+    border-radius: 16px;
+    padding: 15px;
+    box-shadow: 0 8px 20px rgba(0, 55, 85, 0.04);
+    transition: all 0.4s ease;
+    display: inline-block;
+    position: relative;
+}
+
+.team-node-premium:hover, .trainer-node-premium:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 55, 85, 0.08);
+}
+
+.team-node-premium img, .trainer-node-premium img {
+    width: 75px; height: 75px;
+    object-fit: cover; border-radius: 50%;
+    border: 3px solid #f0f7ff; margin-bottom: 10px;
+}
+
+.team-node-premium h6, .trainer-node-premium h6 {
+    font-size: 0.85rem; font-weight: 700; color: var(--movistar-blue); margin: 0;
+}
+
+.team-node-premium p, .trainer-node-premium p {
+    font-size: 0.7rem; color: #888; margin: 0;
+}
+
+/* Trainers flags */
+.flag-badge {
+    position: absolute;
+    top: 60px; right: 25%;
+    background: white;
+    border-radius: 50%;
+    width: 24px; height: 24px;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    font-size: 0.9rem;
+}
+
+/* Connectors & Banners */
+.org-connector { width: 2px; height: 30px; background: #e0e6ed; margin: 0 auto; }
+
+.role-badge-premium {
+    background: var(--movistar-blue);
+    color: white; font-size: 0.6rem;
+    padding: 6px; border-radius: 6px;
+    margin-top: 8px; font-weight: 600;
+}
+
+.cyan-banner-premium {
+    background: var(--movistar-cyan);
+    color: white; padding: 12px 20px;
+    border-radius: 10px; font-weight: 700;
+    text-align: right; font-size: 0.85rem;
+}
+
+/* --- FIX HERRAMIENTAS MÓVIL --- */
+
+.tool-tag {
+    background: rgba(45, 194, 187, 0.1); /* Fondo teal muy suave */
+    color: var(--movistar-blue);
+    border: 1px solid rgba(45, 194, 187, 0.3);
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    white-space: nowrap; /* Evita que el texto se parta en dos líneas */
+    display: inline-block;
+}
+
+.highlight-tag {
+    background: var(--movistar-blue);
+    color: white;
+    border-color: var(--movistar-blue);
+    box-shadow: 0 4px 10px rgba(0, 55, 85, 0.2);
+}
+
+/* Asegurar que la tarjeta premium no tenga una altura fija en móvil */
+@media (max-width: 991px) {
+    .premium-tools-card {
+        height: auto !important;
+        margin-bottom: 20px;
+    }
+}
+
+/* --- PROCESO DE NODOS E2E PREMIUM --- */
+
+.process-flow-container {
+    position: relative;
+    padding: 40px 0;
+}
+
+/* Línea horizontal en Desktop */
+.process-line {
+    position: absolute;
+    top: 90px;
+    left: 10%;
+    right: 10%;
+    height: 2px;
+    background: #e0e6ed;
+    z-index: 0;
+}
+
+.process-node-item {
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+/* Círculo exterior con borde de color */
+.node-circle {
+    width: 100px;
+    height: 100px;
+    background: white;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 4px solid transparent; /* El color se define abajo */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    position: relative;
+    transition: all 0.4s ease;
+}
+
+/* Icono interior con color suave */
+.node-icon {
+   width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem; /* Tamaño del icono */
+    transition: all 0.4s ease;
+}
+
+.node-number {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: var(--movistar-blue);
+    color: white;
+    font-size: 0.7rem;
+    font-weight: bold;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid white;
+}
+
+/* Colores Específicos */
+.border-purple { border-color: #9b2c96; }
+.bg-purple-soft { background-color: rgba(155, 44, 150, 0.1); }
+.text-purple { color: #9b2c96; }
+
+.border-yellow { border-color: #fce83a; }
+.bg-yellow-soft { background-color: rgba(252, 232, 58, 0.1); }
+.text-yellow-dark { color: #bca800; }
+
+.border-orange { border-color: #f4a900; }
+.bg-orange-soft { background-color: rgba(244, 169, 0, 0.1); }
+.text-orange { color: #f4a900; }
+
+.border-cyan { border-color: #00a9e0; }
+.bg-cyan-soft { background-color: rgba(0, 169, 224, 0.1); }
+.text-cyan { color: #00a9e0; }
+
+/* Efecto Hover */
+.process-node-item:hover .node-circle {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 55, 85, 0.1);
+}
+
+/* =========================================
+   MODO RESPONSIVO (MOVIL)
+   ========================================= */
+@media (max-width: 767px) {
+    .process-node-item {
+        display: flex;
+        align-items: center;
+        text-align: left;
+        margin-bottom: 20px;
+        padding-left: 20px;
+    }
+
+    .node-circle {
+        width: 70px;
+        height: 70px;
+        margin: 0 20px 0 0; /* Espacio a la derecha */
+    }
+
+    .node-icon {
+          width: 50px;
+        height: 50px;
+        font-size: 1.3rem;
+    }
+
+    /* Línea vertical en móvil */
+    .process-flow-container::before {
+        content: '';
+        position: absolute;
+        left: 55px; /* Alineada con el centro de los círculos */
+        top: 60px;
+        bottom: 60px;
+        width: 2px;
+        background: #e0e6ed;
+        z-index: 0;
+    }
+}
+
+/* --- BADGE UNI2 PREMIUM --- */
+
+.uni2-platform-badge {
+    display: inline-flex;
+    align-items: center;
+    background: var(--movistar-blue); /* Azul oscuro para máximo contraste */
+    padding: 10px 25px;
+    border-radius: 50px; /* Forma de píldora */
+    color: white;
+    box-shadow: 0 10px 30px rgba(0, 55, 85, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    position: relative;
+    transition: all 0.4s ease;
+}
+
+.uni2-platform-badge:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 15px 40px rgba(0, 169, 224, 0.4);
+}
+
+.uni2-icon-box {
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: var(--movistar-cyan);
+    margin-right: 15px;
+}
+
+.uni2-content {
+    text-align: left;
+    margin-right: 20px;
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+    padding-right: 20px;
+}
+
+.uni2-tag {
+    display: block;
+    font-size: 0.6rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    opacity: 0.7;
+    line-height: 1;
+    margin-bottom: 2px;
+}
+
+.uni2-name {
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: 1px;
+}
+
+.uni2-status {
+    font-size: 0.65rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    letter-spacing: 1px;
+}
+
+/* Punto de pulso animado (Efecto "En Vivo") */
+.pulse-dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--movistar-teal);
+    border-radius: 50%;
+    position: relative;
+}
+
+.pulse-dot::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: var(--movistar-teal);
+    border-radius: 50%;
+    animation: badge-pulse 1.5s infinite;
+}
+
+@keyframes badge-pulse {
+    0% { transform: scale(1); opacity: 1; }
+    100% { transform: scale(3); opacity: 0; }
+}
+
+/* Ajuste para móvil */
+@media (max-width: 576px) {
+    .uni2-platform-badge {
+        padding: 8px 15px;
+    }
+    .uni2-name { font-size: 1rem; }
+    .uni2-content { padding-right: 10px; margin-right: 10px; }
+}

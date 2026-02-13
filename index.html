@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movistar Capacitación - Proceso E2E</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Hoja de Estilos Personalizada -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 1. BARRA DE PROGRESO (SCROLL) -->
+    <div id="scroll-progress"></div>
+
+    <!-- ... (Aquí va todo tu contenido actual: Nav, Header, Secciones, Footer) ... -->
+
+    <!-- 2. BOTÓN VOLVER ARRIBA -->
+    <button id="back-to-top" title="Volver arriba">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+
+    <!-- NAV MENU -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top custom-nav">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-movistar" href="#">
+                Movistar <span class="text-teal">Capacitación</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#proceso">Proceso</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#modocapa">ModoCapa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#flujo">Flujo E2E</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#metricas">Métricas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#equipo">Equipo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gestion">Gestión E2E</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#global">Flujo Global</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HEADER / HERO SECTION -->
+    <header class="hero-section d-flex align-items-center">
+        <div class="container text-white fade-in-section">
+            <h1 class="display-3 fw-bold">Proceso de<br>Capacitación E2E</h1>
+            <p class="lead mt-3 w-75">Desarrollo y aseguramiento de habilidades y conocimientos mínimos para que los puestos claves puedan desempeñar exitosamente las labores inherentes al cargo.</p>
+        </div>
+    </header>
+
+    <!-- ETAPAS DE FORMACIÓN -->
+    <section id="proceso" class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center mb-5 fade-in-section">
+                <small class="text-uppercase text-muted fw-bold">E2E del Proceso</small>
+                <h2 class="section-title">Etapas de Formación</h2>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <!-- Card 1 -->
+                <div class="col-md-4 fade-in-section">
+                    <div class="card h-100 stage-card">
+                        <div class="card-badge">1</div>
+                        <div class="card-body">
+                            <div class="icon-box bg-light-blue mb-3">
+                                <i class="fas fa-user-check"></i>
+                            </div>
+                            <h5 class="card-title">Reclutamiento y Selección</h5>
+                            <p class="card-text text-muted small">Asegurar el perfil exitoso y adecuado de ingreso de los diferentes puestos claves del Call Center.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-md-4 fade-in-section">
+                    <div class="card h-100 stage-card">
+                        <div class="card-badge">2</div>
+                        <div class="card-body">
+                            <div class="icon-box bg-light-blue mb-3">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h5 class="card-title">Proceso de Inducción</h5>
+                            <p class="card-text text-muted small">Diseñar, desarrollar e implementar la formación y mantención de los conocimientos necesarios.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-md-4 fade-in-section">
+                    <div class="card h-100 stage-card">
+                        <div class="card-badge">3</div>
+                        <div class="card-body">
+                            <div class="icon-box bg-light-blue mb-3">
+                                <i class="fas fa-book-open"></i>
+                            </div>
+                            <h5 class="card-title">Proceso de Post-Inducción</h5>
+                            <p class="card-text text-muted small">Asegurar la actualización de nuevos productos y procesos a través de contenidos online.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="col-md-4 fade-in-section">
+                    <div class="card h-100 stage-card">
+                        <div class="card-badge">4</div>
+                        <div class="card-body">
+                            <div class="icon-box bg-light-blue mb-3">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h5 class="card-title">Re-verificación de Habilidades</h5>
+                            <p class="card-text text-muted small">Asegurar que todas las personas vigentes con antigüedad sobre 3 meses tengan la preparación requerida.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                <div class="col-md-4 fade-in-section">
+                    <div class="card h-100 stage-card">
+                        <div class="card-badge">5</div>
+                        <div class="card-body">
+                            <div class="icon-box bg-light-blue mb-3">
+                                <i class="fas fa-medal"></i>
+                            </div>
+                            <h5 class="card-title">Nivelación y Desarrollo</h5>
+                            <p class="card-text text-muted small">Certificación, nivelación y reforzamiento constante a los Trainers y personal clave.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODO CAPA -->
+    <section id="modocapa" class="section-padding bg-white">
+        <div class="container">
+            <div class="text-center mb-5 fade-in-section">
+                <h2 class="section-title">ModoCapa</h2>
+                <p class="text-muted">Aprende, Actualízate e Infórmate — Súmate al autoaprendizaje.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-3 fade-in-section">
+                    <div class="card h-100 simple-card">
+                        <div class="card-body">
+                            <i class="fas fa-route text-teal fs-2 mb-3"></i>
+                            <h6 class="fw-bold">Mis Rutas de Capacitación</h6>
+                            <p class="small text-muted">Plan de entrada personalizado para cada cargo.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 fade-in-section">
+                    <div class="card h-100 simple-card">
+                        <div class="card-body">
+                            <i class="fas fa-book text-teal fs-2 mb-3"></i>
+                            <h6 class="fw-bold">Plan de Inducción</h6>
+                            <p class="small text-muted">Mi plan de inducción al cargo con seguimiento continuo.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 fade-in-section">
+                    <div class="card h-100 simple-card">
+                        <div class="card-body">
+                            <i class="fas fa-file-alt text-teal fs-2 mb-3"></i>
+                            <h6 class="fw-bold">Plan Post Inducción</h6>
+                            <p class="small text-muted">Mi registro de aprendizaje y actualización de contenidos.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 fade-in-section">
+                    <div class="card h-100 simple-card">
+                        <div class="card-body">
+                            <i class="fas fa-lightbulb text-teal fs-2 mb-3"></i>
+                            <h6 class="fw-bold">Aseguramiento E2E</h6>
+                            <p class="small text-muted">Práctica y aseguramiento con soporte de Trainers.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN FLUJO E2E RENOVADA -->
+    <section id="flujo" class="section-padding bg-light-gray">
+        <div class="container text-center">
+            <div class="mb-5 fade-in-section">
+                <small class="text-uppercase text-muted fw-bold">Ruta Crítica</small>
+                <h2 class="section-title">E2E del Proceso</h2>
+            </div>
+
+            <div class="premium-flow fade-in-section">
+                <div class="flow-node node-formacion">Selección</div>
+                <i class="fas fa-chevron-right text-muted opacity-50 d-none d-md-block"></i>
+                <div class="flow-node node-formacion">Formación Inicial / Inducción</div>
+                <i class="fas fa-chevron-right text-muted opacity-50 d-none d-md-block"></i>
+                <div class="flow-node node-calidad">OJT</div>
+                <i class="fas fa-chevron-right text-muted opacity-50 d-none d-md-block"></i>
+                <div class="flow-node node-calidad">Landing / Certificación</div>
+            </div>
+            
+            <div class="premium-flow mt-3 fade-in-section">
+                <div class="flow-node node-formacion">Formación Continua / Post</div>
+                <i class="fas fa-chevron-right text-muted opacity-50 d-none d-md-block"></i>
+                <div class="flow-node node-formacion">Re-verificación</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN MÉTRICAS RENOVADA -->
+    <section id="metricas" class="section-padding bg-white">
+        <div class="container">
+            <div class="text-center mb-5 fade-in-section">
+                <small class="text-uppercase text-teal fw-bold">Business Intelligence</small>
+                <h2 class="section-title">Métricas de Gestión E2E</h2>
+                <p class="text-muted">Indicadores clave de desempeño para el aseguramiento del éxito formativo.</p>
+            </div>
+
+            <div class="row g-4 text-center">
+                <div class="col-md-3 fade-in-section">
+                    <div class="metric-card-premium">
+                        <div class="metric-icon-circle"><i class="fas fa-user-plus"></i></div>
+                        <h5>Calidad del Reclutamiento</h5>
+                    </div>
+                </div>
+                <div class="col-md-3 fade-in-section">
+                    <div class="metric-card-premium">
+                        <div class="metric-icon-circle"><i class="fas fa-chart-line"></i></div>
+                        <h5>Tasa de caída de selección</h5>
+                    </div>
+                </div>
+                <div class="col-md-3 fade-in-section">
+                    <div class="metric-card-premium">
+                        <div class="metric-icon-circle"><i class="fas fa-graduation-cap"></i></div>
+                        <h5>Tasa de caída de capacitación</h5>
+                    </div>
+                </div>
+                <div class="col-md-3 fade-in-section">
+                    <div class="metric-card-premium">
+                        <div class="metric-icon-circle"><i class="fas fa-award"></i></div>
+                        <h5>Tasa de caída de certificación</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN EQUIPO PREMIUM COMPLETA -->
+<section id="equipo" class="section-padding bg-light-gray">
+    <div class="container">
+        
+        <!-- TÍTULO REALINEADO -->
+        <div class="row mb-5 fade-in-section">
+            <div class="col-lg-3 d-none d-lg-block"></div>
+            <div class="col-lg-9 text-center">
+                <small class="text-uppercase text-teal fw-bold">Nuestra Gente</small>
+                <h2 class="section-title">Equipo Capacitación Comercial</h2>
+            </div>
+        </div>
+
+        <div class="row">
+            <!-- COLUMNA IZQUIERDA: MIX DE HERRAMIENTAS (VERSIÓN PC PREMIUM) -->
+            <div class="col-lg-3 d-none d-lg-block fade-in-section">
+                <div class="premium-tools-card">
+                    <h5 class="fw-bold text-movistar mb-4"><i class="fas fa-toolbox me-2"></i>MIX DE HERRAMIENTAS</h5>
+                    <div class="tool-item-premium"><i class="fas fa-check-circle text-teal me-2"></i><small>Diseño instruccional</small></div>
+                    <div class="tool-item-premium"><i class="fas fa-check-circle text-teal me-2"></i><small>Metodologías</small></div>
+                    <div class="tool-item-premium"><i class="fas fa-check-circle text-teal me-2"></i><small>Programas Formativos</small></div>
+                    <div class="tool-item-premium"><i class="fas fa-check-circle text-teal me-2"></i><small>Creación contenidos Online</small></div>
+                    <div class="tool-item-premium"><i class="fas fa-check-circle text-teal me-2"></i><small>Herramientas formación</small></div>
+                    <div class="tool-item-premium"><i class="fas fa-check-circle text-teal me-2"></i><small>Evaluaciones formativas</small></div>
+                    <div class="tool-item-premium"><i class="fas fa-check-circle text-teal me-2"></i><small>Mallas curricular</small></div>
+                    <div class="tool-item-premium"><i class="fas fa-check-circle text-teal me-2"></i><small>Trainers expertos</small></div>
+                    <div class="tool-item-premium"><i class="fas fa-check-circle text-teal me-2"></i><small>Controller</small></div>
+                    <div class="tool-item-premium"><i class="fas fa-check-circle text-teal me-2"></i><small>Reportería</small></div>
+                    <div class="tool-item-premium"><i class="fas fa-check-circle text-teal me-2"></i><small>Dashboard</small></div>
+                </div>
+            </div>
+
+            <!-- COLUMNA DERECHA: ORGANIGRAMA -->
+            <div class="col-lg-9">
+                
+                <!-- NIVEL 1: JORGE CRUZ -->
+                <div class="text-center mb-4 fade-in-section">
+                    <div class="team-node-premium">
+                        <img src="img/Jorge.jpg" alt="Jorge Cruz">
+                        <h6>Jorge Cruz</h6>
+                        <p>Gerente de Área</p>
+                    </div>
+                    <div class="org-connector"></div>
+                </div>
+
+                <!-- NIVEL 2: PAOLA PARODI -->
+                <div class="text-center mb-5 fade-in-section">
+                    <div class="team-node-premium">
+                        <img src="img/paola2.jpeg" alt="Paola Parodi">
+                        <h6>Paola Parodi</h6>
+                        <p>Jefe Área Especialista</p>
+                    </div>
+                </div>
+
+                <!-- NIVEL 3: EQUIPO PRINCIPAL -->
+                <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 justify-content-center mb-5 fade-in-section">
+                    <div class="col text-center">
+                        <div class="team-node-premium w-100 h-100">
+                            <img src="img/eve.jpg" alt="Evelyn">
+                            <h6>Evelyn Lizana</h6>
+                            <div class="role-badge-premium">CCENTER POST VENTA</div>
+                        </div>
+                    </div>
+                    <div class="col text-center">
+                        <div class="team-node-premium w-100 h-100">
+                            <img src="img/eli.jpg" alt="Eliana">
+                            <h6>Eliana Olmedo</h6>
+                            <div class="role-badge-premium">SUCURSALES PNT</div>
+                        </div>
+                    </div>
+                    <div class="col text-center">
+                        <div class="team-node-premium w-100 h-100">
+                            <img src="img/bruno.jpg" alt="Bruno">
+                            <h6>Bruno Venegas</h6>
+                            <div class="role-badge-premium">DISEÑO INSTRUC.</div>
+                        </div>
+                    </div>
+                    <div class="col text-center">
+                        <div class="team-node-premium w-100 h-100">
+                            <img src="img/claudio.jpg" alt="Claudio">
+                            <h6>Claudio Frías</h6>
+                            <div class="role-badge-premium">ADM. Y REPORTERÍA</div>
+                        </div>
+                    </div>
+                    <div class="col text-center">
+                        <div class="team-node-premium w-100 h-100">
+                            <img src="img/claudita.jpg" alt="Claudia">
+                            <h6>Claudia Muñoz</h6>
+                            <div class="role-badge-premium">BACK REGULATORIO</div>
+                        </div>
+                    </div>
+                    <div class="col text-center">
+                        <div class="team-node-premium w-100 h-100">
+                            <img src="img/dani.jpg" alt="Daniela">
+                            <h6>Daniela Colipi</h6>
+                            <div class="role-badge-premium">CCENTER TELEVENTAS</div>
+                        </div>
+                    </div>
+                    <div class="col text-center">
+                        <div class="team-node-premium w-100 h-100">
+                            <img src="img/pato.jpg" alt="Patricio">
+                            <h6>Patricio Velásquez</h6>
+                            <div class="role-badge-premium">DISEÑO AUDIOVISUAL</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BARRA SEPARADORA PREMIUM -->
+                <div class="cyan-banner-premium fade-in-section mb-4">
+                    <i class="fas fa-users-cog me-2"></i> Trainers expertos en contenidos / Controller
+                </div>
+
+                <!-- NIVEL 4: TRAINERS -->
+                <div class="row row-cols-2 row-cols-md-5 g-3 justify-content-center fade-in-section mb-5">
+                    <div class="col text-center">
+                        <div class="trainer-node-premium">
+                            <img src="img/john2.jpeg" alt="Jhon">
+                            <div class="flag-badge">🇨🇴</div>
+                            <h6>Jhon Ramirez</h6>
+                            <p>Televentas</p>
+                        </div>
+                    </div>
+                    <div class="col text-center">
+                        <div class="trainer-node-premium">
+                            <img src="img/anto2.jpeg" alt="Antonia">
+                            <div class="flag-badge">🇵🇪</div>
+                            <h6>Antonia Quispe</h6>
+                            <p>Televentas</p>
+                        </div>
+                    </div>
+                    <div class="col text-center">
+                        <div class="trainer-node-premium">
+                            <img src="img/caro2.jpeg" alt="Carolina">
+                            <div class="flag-badge">🇨🇴</div>
+                            <h6>Carolina Perez</h6>
+                            <p>Ccenter</p>
+                        </div>
+                    </div>
+                    <div class="col text-center">
+                        <div class="trainer-node-premium">
+                            <img src="img/sara2.jpeg" alt="Sara">
+                            <div class="flag-badge">🇨🇱</div>
+                            <h6>Sara Oportus</h6>
+                            <p>Televentas</p>
+                        </div>
+                    </div>
+                    <div class="col text-center">
+                        <div class="trainer-node-premium">
+                            <img src="img/rosa.jpg" alt="Rosa">
+                            <div class="flag-badge">🇵🇪</div>
+                            <h6>Rosa Gonzales</h6>
+                            <p>Ccenter</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- MIX DE HERRAMIENTAS (VERSIÓN MÓVIL PREMIUM) -->
+                <div class="col-12 d-lg-none mt-4 fade-in-section">
+                <div class="premium-tools-card p-4">
+                    <h5 class="fw-bold text-movistar mb-3 text-center">
+                        <i class="fas fa-toolbox me-2"></i>MIX DE HERRAMIENTAS
+                    </h5>
+                    
+                    <!-- Contenedor Flex que acomoda los items automáticamente -->
+                    <div class="d-flex flex-wrap justify-content-center gap-2">
+                        <span class="tool-tag">Diseño instruccional</span>
+                        <span class="tool-tag">Metodologías</span>
+                        <span class="tool-tag">Programas Formativos</span>
+                        <span class="tool-tag">Contenidos Online</span>
+                        <span class="tool-tag">Formación Online</span>
+                        <span class="tool-tag">Evaluaciones</span>
+                        <span class="tool-tag">Mallas curricular</span>
+                        <span class="tool-tag">Trainers expertos</span>
+                        <span class="tool-tag">Controller</span>
+                        <span class="tool-tag">Reportería</span>
+                        <span class="tool-tag">Dashboards</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- =========================================
+     SECCIÓN E2E GESTIÓN (VERSION FINAL CORREGIDA)
+     ========================================= -->
+<section id="gestion" class="section-padding bg-white">
+    <div class="container">
+        
+        <!-- ENCABEZADO SECCIÓN -->
+        <div class="text-center mb-5 fade-in-section">
+            <small class="text-uppercase text-muted fw-bold">Nuestra Gestión</small>
+            <h2 class="section-title">Modelo E2E y Ciclo de Vida</h2>
+        </div>
+
+        <!-- 1. BLOQUES SUPERIORES (DNC, PLANIFICACIÓN...) -->
+        <div class="process-flow-container mb-5 fade-in-section">
+            <!-- Línea conectora de fondo -->
+            <div class="process-line d-none d-md-block"></div>
+
+            <div class="row g-4 justify-content-center position-relative">
+                <!-- Paso 1: DNC -->
+                <div class="col-md-3 col-12">
+                    <div class="process-node-item">
+                        <div class="node-circle border-purple">
+                            <div class="node-icon bg-purple-soft text-purple">
+                                <i class="fas fa-search"></i>
+                            </div>
+                            <span class="node-number">01</span>
+                        </div>
+                        <div class="node-content">
+                            <h5 class="fw-bold">DNC</h5>
+                            <p class="small text-muted d-md-none">Detección de Necesidades</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paso 2: Planificación -->
+                <div class="col-md-3 col-12">
+                    <div class="process-node-item">
+                        <div class="node-circle border-yellow">
+                            <div class="node-icon bg-yellow-soft text-yellow-dark">
+                                <i class="fas fa-pencil-ruler"></i>
+                            </div>
+                            <span class="node-number">02</span>
+                        </div>
+                        <div class="node-content">
+                            <h5 class="fw-bold">Planificación</h5>
+                            <p class="small text-muted d-md-none">Diseño Instruccional</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paso 3: Implementación -->
+                <div class="col-md-3 col-12">
+                    <div class="process-node-item">
+                        <div class="node-circle border-orange">
+                            <div class="node-icon bg-orange-soft text-orange">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <span class="node-number">03</span>
+                        </div>
+                        <div class="node-content">
+                            <h5 class="fw-bold">Implementación</h5>
+                            <p class="small text-muted d-md-none">Ejecución del Plan</p>
+                        </div>
+                    </div>
+                </div>
+
+            <!-- Paso 4: Aseguramiento -->
+            <div class="col-md-3 col-12">
+                <div class="process-node-item">
+                    <div class="node-circle border-cyan">
+                        <div class="node-icon bg-cyan-soft text-cyan">
+                            <!-- Usamos fa-shield-alt que es universal y gratuito -->
+                            <i class="fas fa-shield-alt"></i> 
+                        </div>
+                        <span class="node-number">04</span>
+                    </div>
+                    <div class="node-content">
+                        <h5 class="fw-bold">Aseguramiento</h5>
+                        <!-- Texto auxiliar que solo se ve en móvil para rellenar el espacio -->
+                        <p class="small text-muted d-md-none">Validación y Control de Calidad</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <hr class="my-5 opacity-25">
+
+        <!-- 2. CICLO DE VIDA DEL EJECUTIVO -->
+        <div class="text-center mb-5 fade-in-section">
+            <h4 class="fw-bold text-movistar">Ciclo de Vida del Ejecutivo</h4>
+            <p class="text-muted small">Flujo de desarrollo desde el ingreso hasta la formación continua</p>
+        </div>
+
+        <div class="row justify-content-center align-items-stretch g-4 fade-in-section">
+            
+            <!-- CAJA 1: FORMACIÓN -->
+            <div class="col-11 col-md-6 col-lg-3 mx-auto mx-lg-0">
+                <div class="lifecycle-box border-movistar h-100">
+                    <div class="box-header bg-movistar-blue text-white">
+                        <i class="fas fa-user-graduate me-2"></i>FORMACIÓN
+                    </div>
+                    <div class="box-body">
+                        <div class="step-item">
+                            <div class="step-icon"><i class="fas fa-search"></i></div>
+                            <span>Selección</span>
+                        </div>
+                        <div class="step-line"></div>
+                        <div class="step-item">
+                            <div class="step-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                            <span>Inducción</span>
+                        </div>
+                        <div class="step-line"></div>
+                        <div class="step-item">
+                            <div class="step-icon"><i class="fas fa-users"></i></div>
+                            <span>OJT</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FLECHA PC -->
+            <div class="col-lg-1 d-none d-lg-flex justify-content-center align-items-center">
+                <i class="fas fa-chevron-right text-muted fs-3 opacity-25"></i>
+            </div>
+
+            <!-- CAJA 2: CALIDAD (Desplazada en móvil) -->
+            <div class="col-11 col-md-6 col-lg-3 offset-mobile-right">
+                <div class="lifecycle-box dashed-style h-100 position-relative">
+                    <span class="badge bg-danger position-absolute badge-top">Punto Crítico</span>
+                    <div class="box-header bg-movistar-blue text-white">
+                        <i class="fas fa-check-double me-2"></i>CALIDAD
+                    </div>
+                    <div class="box-body">
+                        <div class="step-item">
+                            <div class="step-icon border-danger text-danger pulse-anim"><i class="fas fa-plane-arrival"></i></div>
+                            <span class="fw-bold">Landing</span>
+                        </div>
+                        <div class="step-line dashed-line"></div>
+                        <div class="step-item">
+                            <div class="step-icon border-movistar text-movistar"><i class="fas fa-certificate"></i></div>
+                            <span class="fw-bold">Certificación</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FLECHA PC -->
+            <div class="col-lg-1 d-none d-lg-flex justify-content-center align-items-center">
+                <i class="fas fa-chevron-right text-muted fs-3 opacity-25"></i>
+            </div>
+
+            <!-- CAJA 3: CONTINUIDAD (Desplazada en móvil) -->
+            <div class="col-11 col-md-6 col-lg-3 offset-mobile-right">
+                <div class="lifecycle-box border-movistar h-100">
+                    <div class="box-header bg-movistar-blue text-white">
+                        <i class="fas fa-sync me-2"></i>CONTINUIDAD
+                    </div>
+                    <div class="box-body">
+                        <div class="step-item">
+                            <div class="step-icon"><i class="fas fa-sync-alt"></i></div>
+                            <span>Post Inducción</span>
+                        </div>
+                        <div class="step-line"></div>
+                        <div class="step-item">
+                            <div class="step-icon"><i class="fas fa-clipboard-check"></i></div>
+                            <span>Re-Check</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- 3. CANALES (CÁPSULAS) -->
+        <div class="row justify-content-center mt-5 pt-4 fade-in-section">
+            <div class="col-12 text-center">
+                <div class="d-flex flex-wrap justify-content-center gap-2">
+                    <div class="channel-pill"><i class="fas fa-headset"></i> Call Center</div>
+                    <div class="channel-pill"><i class="fas fa-store"></i> Distribución</div>
+                    <div class="channel-pill"><i class="fas fa-laptop"></i> Canal Digital</div>
+                    <div class="channel-pill"><i class="fas fa-building"></i> Sucursal</div>
+                    <div class="channel-pill"><i class="fas fa-server"></i> Back Office</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+ <!-- SECCIÓN FLUJO GLOBAL -->
+<section id="global" class="section-padding bg-light-gray">
+    <div class="container">
+        <!-- TÍTULO -->
+        <div class="text-center mb-5 fade-in-section">
+            <small class="text-uppercase text-muted fw-bold">Modelo Operativo</small>
+            <h2 class="section-title">Flujo Global de Trabajo</h2>
+        </div>
+
+        <!-- FILA 1: TARJETAS (Arriba) -->
+        <div class="row g-4 justify-content-center mb-5 fade-in-section">
+            <!-- Tarjeta 01 -->
+            <div class="col-md-5 col-lg-5">
+                <div class="global-card bg-teal text-white p-4 rounded-4 shadow-sm h-100">
+                    <h3 class="display-6 fw-bold opacity-50">01</h3>
+                    <h5 class="fw-bold">Capacitación Comercial</h5>
+                    <div class="text-end mt-3"><i class="fas fa-chalkboard-teacher fs-2 opacity-50"></i></div>
+                </div>
+            </div>
+            <!-- Tarjeta 02 -->
+            <div class="col-md-5 col-lg-5">
+                <div class="global-card bg-orange text-white p-4 rounded-4 shadow-sm h-100">
+                    <h3 class="display-6 fw-bold opacity-50">02</h3>
+                    <h5 class="fw-bold">Canal Operación Chile</h5>
+                    <div class="text-end mt-3"><i class="fas fa-map-marked-alt fs-2 opacity-50"></i></div>
+                </div>
+            </div>
+            <!-- Tarjeta 03 -->
+            <div class="col-md-5 col-lg-5">
+                <div class="global-card bg-dark-blue text-white p-4 rounded-4 shadow-sm h-100">
+                    <h3 class="display-6 fw-bold opacity-50">03</h3>
+                    <h5 class="fw-bold">Proveedores Call Center</h5>
+                    <div class="text-end mt-3"><i class="fas fa-users-cog fs-2 opacity-50"></i></div>
+                </div>
+            </div>
+            <!-- Tarjeta 04 -->
+            <div class="col-md-5 col-lg-5">
+                <div class="global-card bg-light-brown text-white p-4 rounded-4 shadow-sm h-100">
+                    <h3 class="display-6 fw-bold opacity-50">04</h3>
+                    <h5 class="fw-bold">Contenidos Academia</h5>
+                    <div class="text-end mt-3"><i class="fas fa-book fs-2 opacity-50"></i></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FILA 2: PIRÁMIDE (Abajo y Centrada) -->
+        <div class="row justify-content-center fade-in-section mt-5">
+            <div class="col-lg-8"> <!-- Limitamos el ancho para que no se estire demasiado -->
+                <div class="pyramid-wrapper text-center">
+                    
+                    <!-- Icono Superior -->
+                    <div class="mb-3">
+                         <span class="badge rounded-circle bg-info p-3">
+                            <i class="fas fa-paper-plane text-white fs-4"></i>
+                         </span>
+                    </div>
+                    
+                    <!-- Niveles de la Pirámide -->
+                    <div class="pyramid-level level-1">
+                        (TTT) TRAINERS TCH
+                    </div>
+                    <div class="arrow-down">↓</div>
+                    
+                    <div class="pyramid-level level-2">
+                        TRAINERS PROVEEDOR
+                    </div>
+                    <div class="arrow-down">↓</div>
+
+                    <div class="pyramid-level level-3">
+                        SUPERVISORES / MONITOR DE CALIDAD
+                    </div>
+                    <div class="arrow-down">↓</div>
+
+                    <div class="pyramid-level level-4">
+                        EJECUTIVOS DE ATENCIÓN
+                    </div>
+
+                    <!-- BASE DEL PROCESO: BADGE UNI2 PREMIUM -->
+                <div class="text-center mt-5 mb-4 fade-in-section">
+                    <div class="uni2-platform-badge">
+                        <div class="uni2-icon-box">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div class="uni2-content">
+                            <span class="uni2-tag">ACADEMIA</span>
+                            <h4 class="uni2-name">COMERCIAL</h4>
+                        </div>
+                        <div class="uni2-status">
+                            <span class="pulse-dot"></span>
+                            ACTIVO
+                        </div>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+    <!-- FOOTER -->
+    <footer class="bg-movistar-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <h5 class="fw-bold mb-1">Capacitación Comercial — Canales de Atención</h5>
+            <small class="text-white-50">Movistar TCH Chile • Proceso E2E de Formación</small>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
